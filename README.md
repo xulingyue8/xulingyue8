@@ -22,7 +22,7 @@
 **试试这样用**：「我想做一个课件，帮我把需求整理成完整提示词」
 
 **一条命令安装**：`npx skills add xulingyue8/x-prompt`
-WorkBuddy 用户：下载 ZIP →「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，新建会话生效。完整说明见 [README](https://github.com/xulingyue8/x-prompt#readme)。
+或下载 ZIP 放到所用 Agent 的 skills 目录，各 Agent 完整路径见 [README](https://github.com/xulingyue8/x-prompt#readme)。
 
 ---
 
